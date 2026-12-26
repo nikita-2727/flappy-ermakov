@@ -1,0 +1,1354 @@
+fileFormatVersion: 2
+guid: 1765d02afffcb4547bf8de87f7f7ffa8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4679397111825776259
+    second: ermakov_0
+  - first:
+      213: 2953587228533614366
+    second: ermakov_1
+  - first:
+      213: -2235647144763424099
+    second: ermakov_2
+  - first:
+      213: 7587232466371378717
+    second: ermakov_3
+  - first:
+      213: -1870995059136263620
+    second: ermakov_4
+  - first:
+      213: 9169564529873418692
+    second: ermakov_5
+  - first:
+      213: -4253622760154896944
+    second: ermakov_6
+  - first:
+      213: 6178083202344942404
+    second: ermakov_7
+  - first:
+      213: -5888846784743069788
+    second: ermakov_8
+  - first:
+      213: 5112061012340472760
+    second: ermakov_9
+  - first:
+      213: 6431495393437667546
+    second: ermakov_10
+  - first:
+      213: 8670653173232710154
+    second: ermakov_11
+  - first:
+      213: 7510789993697471536
+    second: ermakov_12
+  - first:
+      213: 8874879206117850127
+    second: ermakov_13
+  - first:
+      213: 1763442099450119233
+    second: ermakov_14
+  - first:
+      213: -5350058004914282086
+    second: ermakov_15
+  - first:
+      213: 8196798277330828581
+    second: ermakov_16
+  - first:
+      213: 8826885714299091399
+    second: ermakov_17
+  - first:
+      213: 5253152497149700697
+    second: ermakov_18
+  - first:
+      213: -4629012925990598064
+    second: ermakov_19
+  - first:
+      213: -3778757162368752747
+    second: ermakov_20
+  - first:
+      213: 1662518861806080328
+    second: ermakov_21
+  - first:
+      213: 8593950728877322153
+    second: ermakov_22
+  - first:
+      213: -3708714141304890538
+    second: ermakov_23
+  - first:
+      213: 5407434348854923255
+    second: ermakov_24
+  - first:
+      213: -9201329591060103356
+    second: ermakov_25
+  - first:
+      213: -773656665061139499
+    second: ermakov_26
+  - first:
+      213: -3891373739033708741
+    second: ermakov_27
+  - first:
+      213: -2085092938941832288
+    second: ermakov_28
+  - first:
+      213: -3204767235401262829
+    second: ermakov_29
+  - first:
+      213: 831951419149207557
+    second: ermakov_30
+  - first:
+      213: -5228222574611960749
+    second: ermakov_31
+  - first:
+      213: 6155671623571758046
+    second: ermakov_32
+  - first:
+      213: -1724856361327580773
+    second: ermakov_33
+  - first:
+      213: 7722729327895277271
+    second: ermakov_34
+  - first:
+      213: -8669828701298986845
+    second: ermakov_35
+  - first:
+      213: 8462497664692237474
+    second: ermakov_36
+  - first:
+      213: 8534451180882368834
+    second: ermakov_37
+  - first:
+      213: 5131398363185606612
+    second: ermakov_38
+  - first:
+      213: -7460925100851145999
+    second: ermakov_39
+  - first:
+      213: -3379650793039241629
+    second: ermakov_40
+  - first:
+      213: 2671101065167858306
+    second: ermakov_41
+  - first:
+      213: 926657893418736453
+    second: ermakov_42
+  - first:
+      213: 2997485703999474329
+    second: ermakov_43
+  - first:
+      213: 1438448913706114288
+    second: ermakov_44
+  - first:
+      213: 7577462866378600106
+    second: ermakov_45
+  - first:
+      213: -427001550741687718
+    second: ermakov_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 700
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ermakov_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1253
+        height: 1242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e3d5571ee80f040800000000000000
+      internalID: 4679397111825776259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_1
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 1229
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1760e18fef3df820800000000000000
+      internalID: 2953587228533614366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_2
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1191
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92824d44c269f0e0800000000000000
+      internalID: -2235647144763424099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_3
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1189
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e7062bab34b4960800000000000000
+      internalID: 7587232466371378717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_4
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1118
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a0cab18e3e806e0800000000000000
+      internalID: -1870995059136263620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_5
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1114
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c970248b56d04f70800000000000000
+      internalID: 9169564529873418692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_6
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 899
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d56374e2a818f4c0800000000000000
+      internalID: -4253622760154896944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_7
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 858
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bf39c80f5fcb550800000000000000
+      internalID: 6178083202344942404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_8
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 875
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a720babc0d964ea0800000000000000
+      internalID: -5888846784743069788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_9
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 853
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb7da6e760b1f640800000000000000
+      internalID: 5112061012340472760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_10
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 859
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0d96c1cf2414950800000000000000
+      internalID: 6431495393437667546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_11
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 839
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0236293f19545870800000000000000
+      internalID: 8670653173232710154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_12
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 773
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c65e494bfab3860800000000000000
+      internalID: 7510789993697471536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_13
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 729
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0cb729ed97e92b70800000000000000
+      internalID: 8874879206117850127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 674
+        width: 6
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14481bf0f31097810800000000000000
+      internalID: 1763442099450119233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_15
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 688
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9169512796c0c5b0800000000000000
+      internalID: -5350058004914282086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_16
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 665
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d76dfca90e0c170800000000000000
+      internalID: 8196798277330828581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 633
+        width: 5
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c974c15ac56f7a70800000000000000
+      internalID: 8826885714299091399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_18
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 634
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a609f1d52f6e840800000000000000
+      internalID: 5253152497149700697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_19
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 626
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a83a5f44172cfb0800000000000000
+      internalID: -4629012925990598064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_20
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 617
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5932c8ca1682f8bc0800000000000000
+      internalID: -3778757162368752747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_21
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 610
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841965ea814721710800000000000000
+      internalID: 1662518861806080328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_22
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 600
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af21fbb7a8d34770800000000000000
+      internalID: 8593950728877322153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_23
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 530
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bdd0a5320088cc0800000000000000
+      internalID: -3708714141304890538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_24
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 510
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff4eb5f3e01b0b40800000000000000
+      internalID: 5407434348854923255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_25
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 493
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f7297dc7f4e4080800000000000000
+      internalID: -9201329591060103356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_26
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 416
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbdae4bc5b6345f0800000000000000
+      internalID: -773656665061139499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_27
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 425
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37bc94a3301ff9c0800000000000000
+      internalID: -3891373739033708741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_28
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 423
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a362b2f4034013e0800000000000000
+      internalID: -2085092938941832288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_29
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 401
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319d812dd216683d0800000000000000
+      internalID: -3204767235401262829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_30
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 399
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50845c8686fab8b00800000000000000
+      internalID: 831951419149207557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_31
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 405
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c6399c44f9177b0800000000000000
+      internalID: -5228222574611960749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_32
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 393
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb52fc3ab65d6550800000000000000
+      internalID: 6155671623571758046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_33
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 351
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b992f7e27441018e0800000000000000
+      internalID: -1724856361327580773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_34
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 371
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de60bd2865ac2b60800000000000000
+      internalID: 7722729327895277271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_35
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 312
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0769b1bb49ea780800000000000000
+      internalID: -8669828701298986845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_36
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 336
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4bd803ac4d07570800000000000000
+      internalID: 8462497664692237474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_37
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 306
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249186da126707670800000000000000
+      internalID: 8534451180882368834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_38
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 79
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfe2bebf93663740800000000000000
+      internalID: 5131398363185606612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_39
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 49
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2d8f38628757890800000000000000
+      internalID: -7460925100851145999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_40
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 31
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e570882811911d0800000000000000
+      internalID: -3379650793039241629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_41
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 49
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a6f744448a11520800000000000000
+      internalID: 2671101065167858306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_42
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b1985c1762cdc00800000000000000
+      internalID: 926657893418736453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_43
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 31
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a433ecd55399920800000000000000
+      internalID: 2997485703999474329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_44
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 31
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fcdff07aa566f310800000000000000
+      internalID: 1438448913706114288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_45
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 17
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaea531745e882960800000000000000
+      internalID: 7577462866378600106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ermakov_46
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 15
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5230891a5cf21af0800000000000000
+      internalID: -427001550741687718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ermakov_0: 4679397111825776259
+      ermakov_1: 2953587228533614366
+      ermakov_10: 6431495393437667546
+      ermakov_11: 8670653173232710154
+      ermakov_12: 7510789993697471536
+      ermakov_13: 8874879206117850127
+      ermakov_14: 1763442099450119233
+      ermakov_15: -5350058004914282086
+      ermakov_16: 8196798277330828581
+      ermakov_17: 8826885714299091399
+      ermakov_18: 5253152497149700697
+      ermakov_19: -4629012925990598064
+      ermakov_2: -2235647144763424099
+      ermakov_20: -3778757162368752747
+      ermakov_21: 1662518861806080328
+      ermakov_22: 8593950728877322153
+      ermakov_23: -3708714141304890538
+      ermakov_24: 5407434348854923255
+      ermakov_25: -9201329591060103356
+      ermakov_26: -773656665061139499
+      ermakov_27: -3891373739033708741
+      ermakov_28: -2085092938941832288
+      ermakov_29: -3204767235401262829
+      ermakov_3: 7587232466371378717
+      ermakov_30: 831951419149207557
+      ermakov_31: -5228222574611960749
+      ermakov_32: 6155671623571758046
+      ermakov_33: -1724856361327580773
+      ermakov_34: 7722729327895277271
+      ermakov_35: -8669828701298986845
+      ermakov_36: 8462497664692237474
+      ermakov_37: 8534451180882368834
+      ermakov_38: 5131398363185606612
+      ermakov_39: -7460925100851145999
+      ermakov_4: -1870995059136263620
+      ermakov_40: -3379650793039241629
+      ermakov_41: 2671101065167858306
+      ermakov_42: 926657893418736453
+      ermakov_43: 2997485703999474329
+      ermakov_44: 1438448913706114288
+      ermakov_45: 7577462866378600106
+      ermakov_46: -427001550741687718
+      ermakov_5: 9169564529873418692
+      ermakov_6: -4253622760154896944
+      ermakov_7: 6178083202344942404
+      ermakov_8: -5888846784743069788
+      ermakov_9: 5112061012340472760
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
